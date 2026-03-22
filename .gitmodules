@@ -1,0 +1,6 @@
+[submodule "test-player"]
+	path = test-player
+	url = git@github.com:lukzed/test-player.git
+[submodule "test-handler-shaka"]
+	path = test-handler-shaka
+	url = git@github.com:lukzed/test-handler-shaka.git
