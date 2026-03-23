@@ -1,0 +1,3 @@
+packages:
+  - test-player
+  - test-handler-shaka

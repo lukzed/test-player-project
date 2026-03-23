@@ -1,0 +1,7 @@
+{ 
+    "name": "test-player-project", 
+    "private": true,
+    "scripts": {
+        "start:test-player":""
+    }
+}
